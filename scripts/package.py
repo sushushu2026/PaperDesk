@@ -29,6 +29,9 @@ def bundle(version):
     for f in ('formula_worker.py','math_worker.py','math_svg.cjs','PaperDesk.ico','text_ocr.ps1','apply-update.ps1'):
         shutil.copy2(ROOT/'src'/f,APP/f)
     for f in ('LICENSE','THIRD_PARTY.md'):shutil.copy2(ROOT/f,APP/f)
+    notices=APP/'_internal'/'paperdesk-licenses'
+    notices.mkdir(exist_ok=True)
+    for f in ('THIRD_PARTY_NOTICES.txt','DEPENDENCIES.tsv','SOURCE_CODE.md'):shutil.copy2(ROOT/f,notices/f)
     (APP/'release.json').write_text(json.dumps({'version':version}),'utf8')
     for name in ('translate.exe','node-runtime/node.exe','ocr-runtime/python.exe','model/inference.pdiparams','dictionary.sqlite3','node_modules/mathjax-full/package.json','_internal/_tk_data/tk.tcl'):
         if not (APP/name).is_file():raise FileNotFoundError(name)
