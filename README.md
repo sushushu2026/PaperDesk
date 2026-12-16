@@ -35,4 +35,4 @@
 
 ## 许可
 
-自有代码采用 [MIT](LICENSE)。第三方组件遵循各自许可，详见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+项目整体发行采用 [AGPL-3.0](LICENSE)。第三方组件遵循各自许可，详见 [THIRD_PARTY.md](THIRD_PARTY.md)。

@@ -1,0 +1,104 @@
+Component	Version	Declared license (metadata)	Upstream version page	Package path
+aiohappyeyeballs	2.7.1	PSF-2.0	https://pypi.org/project/aiohappyeyeballs/2.7.1/	deps/aiohappyeyeballs-2.7.1.dist-info
+aiohttp	3.14.5	Apache-2.0 AND MIT	https://pypi.org/project/aiohttp/3.14.5/	deps/aiohttp-3.14.5.dist-info
+aiosignal	1.4.0	Apache 2.0	https://pypi.org/project/aiosignal/1.4.0/	deps/aiosignal-1.4.0.dist-info
+aistudio_sdk	0.3.9	Apache-2.0	https://pypi.org/project/aistudio_sdk/0.3.9/	deps/aistudio_sdk-0.3.9.dist-info
+altgraph	0.17.5	MIT	https://pypi.org/project/altgraph/0.17.5/	deps/altgraph-0.17.5.dist-info
+annotated-types	0.8.0	MIT	https://pypi.org/project/annotated-types/0.8.0/	deps/annotated_types-0.8.0.dist-info
+anyio	4.16.0	MIT	https://pypi.org/project/anyio/4.16.0/	deps/anyio-4.16.0.dist-info
+attrs	26.1.0	MIT	https://pypi.org/project/attrs/26.1.0/	deps/attrs-26.1.0.dist-info
+autocommand	2.2.2	LGPLv3	https://pypi.org/project/autocommand/2.2.2/	deps/setuptools/_vendor/autocommand-2.2.2.dist-info
+backports.tarfile	1.2.0	MIT License	https://pypi.org/project/backports.tarfile/1.2.0/	deps/setuptools/_vendor/backports.tarfile-1.2.0.dist-info
+bce-python-sdk	0.9.79	Apache License 2.0	https://pypi.org/project/bce-python-sdk/0.9.79/	deps/bce_python_sdk-0.9.79.dist-info
+certifi	2026.11.20	MPL-2.0	https://pypi.org/project/certifi/2026.11.20/	deps/certifi-2026.11.20.dist-info
+cffi	2.1.1	MIT-0	https://pypi.org/project/cffi/2.1.1/	deps/cffi-2.1.1.dist-info
+chardet	7.7.0	0BSD	https://pypi.org/project/chardet/7.7.0/	deps/chardet-7.7.0.dist-info
+charset-normalizer	3.5.3	MIT	https://pypi.org/project/charset-normalizer/3.5.3/	deps/charset_normalizer-3.5.3.dist-info
+click	8.5.1	BSD-3-Clause	https://pypi.org/project/click/8.5.1/	deps/click-8.5.1.dist-info
+colorama	0.4.6	BSD License	https://pypi.org/project/colorama/0.4.6/	deps/colorama-0.4.6.dist-info
+colorlog	6.12.0	MIT License	https://pypi.org/project/colorlog/6.12.0/	deps/colorlog-6.12.0.dist-info
+contourpy	1.4.0	BSD-3-Clause	https://pypi.org/project/contourpy/1.4.0/	math-deps/contourpy-1.4.0.dist-info
+crc32c	2.9.post0	LGPL-2.1-or-later	https://pypi.org/project/crc32c/2.9.post0/	deps/crc32c-2.9.post0.dist-info
+cryptography	51.0.0	Apache-2.0 OR BSD-3-Clause	https://pypi.org/project/cryptography/51.0.0/	deps/cryptography-51.0.0.dist-info
+cycler	0.12.1	BSD License	https://pypi.org/project/cycler/0.12.1/	math-deps/cycler-0.12.1.dist-info
+filelock	4.3.2	MIT	https://pypi.org/project/filelock/4.3.2/	deps/filelock-4.3.2.dist-info
+fonttools	4.69.1	MIT	https://pypi.org/project/fonttools/4.69.1/	math-deps/fonttools-4.69.1.dist-info
+frozenlist	1.8.0	Apache-2.0	https://pypi.org/project/frozenlist/1.8.0/	deps/frozenlist-1.8.0.dist-info
+fsspec	2026.9.0	BSD-3-Clause	https://pypi.org/project/fsspec/2026.9.0/	deps/fsspec-2026.9.0.dist-info
+ftfy	6.3.1	Apache-2.0	https://pypi.org/project/ftfy/6.3.1/	deps/ftfy-6.3.1.dist-info
+future	1.0.0	MIT	https://pypi.org/project/future/1.0.0/	deps/future-1.0.0.dist-info
+h11	0.16.0	MIT	https://pypi.org/project/h11/0.16.0/	deps/h11-0.16.0.dist-info
+hf-xet	1.8.0	Apache-2.0	https://pypi.org/project/hf-xet/1.8.0/	deps/hf_xet-1.8.0.dist-info
+httpcore	1.0.9	BSD-3-Clause	https://pypi.org/project/httpcore/1.0.9/	deps/httpcore-1.0.9.dist-info
+httpcore2	2.17.0	BSD-3-Clause	https://pypi.org/project/httpcore2/2.17.0/	deps/httpcore2-2.17.0.dist-info
+httpx	0.29.0	BSD-3-Clause	https://pypi.org/project/httpx/0.29.0/	deps/httpx-0.29.0.dist-info
+httpx2	2.17.0	BSD-3-Clause	https://pypi.org/project/httpx2/2.17.0/	deps/httpx2-2.17.0.dist-info
+huggingface_hub	2.5.0	Apache-2.0	https://pypi.org/project/huggingface_hub/2.5.0/	deps/huggingface_hub-2.5.0.dist-info
+idna	3.20	BSD-3-Clause	https://pypi.org/project/idna/3.20/	deps/idna-3.20.dist-info
+imagesize	2.0.1	MIT	https://pypi.org/project/imagesize/2.0.1/	deps/imagesize-2.0.1.dist-info
+importlib_metadata	8.7.1	Apache-2.0	https://pypi.org/project/importlib_metadata/8.7.1/	deps/setuptools/_vendor/importlib_metadata-8.7.1.dist-info
+jaraco.context	6.1.0	MIT	https://pypi.org/project/jaraco.context/6.1.0/	deps/setuptools/_vendor/jaraco_context-6.1.0.dist-info
+jaraco.functools	4.4.0	MIT	https://pypi.org/project/jaraco.functools/4.4.0/	deps/setuptools/_vendor/jaraco_functools-4.4.0.dist-info
+jaraco.text	4.0.0	MIT License	https://pypi.org/project/jaraco.text/4.0.0/	deps/setuptools/_vendor/jaraco.text-4.0.0.dist-info
+kiwisolver	1.5.1	BSD License	https://pypi.org/project/kiwisolver/1.5.1/	math-deps/kiwisolver-1.5.1.dist-info
+matplotlib	3.11.2	Python Software Foundation License	https://pypi.org/project/matplotlib/3.11.2/	math-deps/matplotlib-3.11.2.dist-info
+modelscope	1.40.3	Apache-2.0	https://pypi.org/project/modelscope/1.40.3/	deps/modelscope-1.40.3.dist-info
+modelscope-hub	0.7.2	Apache-2.0	https://pypi.org/project/modelscope-hub/0.7.2/	deps/modelscope_hub-0.7.2.dist-info
+more-itertools	10.8.0	MIT	https://pypi.org/project/more-itertools/10.8.0/	deps/setuptools/_vendor/more_itertools-10.8.0.dist-info
+multidict	7.2.1	Apache-2.0	https://pypi.org/project/multidict/7.2.1/	deps/multidict-7.2.1.dist-info
+networkx	3.7	BSD-3-Clause	https://pypi.org/project/networkx/3.7/	deps/networkx-3.7.dist-info
+numpy	2.3.5	BSD License	https://pypi.org/project/numpy/2.3.5/	deps/numpy-2.3.5.dist-info
+numpy	2.5.5	BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0	https://pypi.org/project/numpy/2.5.5/	math-deps/numpy-2.5.5.dist-info
+opencv-contrib-python	4.10.0.84	Apache 2.0	https://pypi.org/project/opencv-contrib-python/4.10.0.84/	deps/opencv_contrib_python-4.10.0.84.dist-info
+opt-einsum	3.3.0	MIT	https://pypi.org/project/opt-einsum/3.3.0/	deps/opt_einsum-3.3.0.dist-info
+packaging	26.3	Apache-2.0 OR BSD-2-Clause	https://pypi.org/project/packaging/26.3/	deps/setuptools/_vendor/packaging-26.3.dist-info
+packaging	26.4	Apache-2.0 OR BSD-2-Clause	https://pypi.org/project/packaging/26.4/	deps/packaging-26.4.dist-info
+packaging	26.4	Apache-2.0 OR BSD-2-Clause	https://pypi.org/project/packaging/26.4/	math-deps/packaging-26.4.dist-info
+paddleocr	3.7.0	Apache License 2.0	https://pypi.org/project/paddleocr/3.7.0/	deps/paddleocr-3.7.0.dist-info
+paddlepaddle	3.3.1	Apache Software License	https://pypi.org/project/paddlepaddle/3.3.1/	deps/paddlepaddle-3.3.1.dist-info
+paddlex	3.7.2	Apache-2.0	https://pypi.org/project/paddlex/3.7.2/	deps/paddlex-3.7.2.dist-info
+pandas	3.1.2	BSD-3-Clause	https://pypi.org/project/pandas/3.1.2/	deps/pandas-3.1.2.dist-info
+pefile	2024.8.26	MIT	https://pypi.org/project/pefile/2024.8.26/	deps/pefile-2024.8.26.dist-info
+pillow	13.0.0	MIT-CMU	https://pypi.org/project/pillow/13.0.0/	deps/pillow-13.0.0.dist-info
+pillow	13.0.0	MIT-CMU	https://pypi.org/project/pillow/13.0.0/	math-deps/pillow-13.0.0.dist-info
+platformdirs	4.4.0	MIT	https://pypi.org/project/platformdirs/4.4.0/	deps/setuptools/_vendor/platformdirs-4.4.0.dist-info
+prettytable	3.19.0	BSD-3-Clause	https://pypi.org/project/prettytable/3.19.0/	deps/prettytable-3.19.0.dist-info
+propcache	0.5.4	Apache-2.0	https://pypi.org/project/propcache/0.5.4/	deps/propcache-0.5.4.dist-info
+protobuf	7.36.2	3-Clause BSD License	https://pypi.org/project/protobuf/7.36.2/	deps/protobuf-7.36.2.dist-info
+psutil	7.2.2	BSD-3-Clause	https://pypi.org/project/psutil/7.2.2/	deps/psutil-7.2.2.dist-info
+py-cpuinfo	9.0.0	MIT	https://pypi.org/project/py-cpuinfo/9.0.0/	deps/py_cpuinfo-9.0.0.dist-info
+pyclipper	1.4.0	MIT	https://pypi.org/project/pyclipper/1.4.0/	deps/pyclipper-1.4.0.dist-info
+pycparser	3.12	BSD-3-Clause	https://pypi.org/project/pycparser/3.12/	deps/pycparser-3.12.dist-info
+pycryptodome	4.7.0	BSD-2-Clause AND Unlicense AND MIT	https://pypi.org/project/pycryptodome/4.7.0/	deps/pycryptodome-4.7.0.dist-info
+pydantic	2.14.4	MIT	https://pypi.org/project/pydantic/2.14.4/	deps/pydantic-2.14.4.dist-info
+pydantic_core	2.50.5	MIT	https://pypi.org/project/pydantic_core/2.50.5/	deps/pydantic_core-2.50.5.dist-info
+pyinstaller	6.22.3	GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)	https://pypi.org/project/pyinstaller/6.22.3/	deps/pyinstaller-6.22.3.dist-info
+pyinstaller-hooks-contrib	2026.10	Apache Software License; GNU General Public License v2 (GPLv2)	https://pypi.org/project/pyinstaller-hooks-contrib/2026.10/	deps/pyinstaller_hooks_contrib-2026.10.dist-info
+pymupdf	2.2	Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License	https://pypi.org/project/pymupdf/2.2/	_internal/pymupdf-2.2.dist-info
+pyparsing	3.3.3	MIT	https://pypi.org/project/pyparsing/3.3.3/	math-deps/pyparsing-3.3.3.dist-info
+pypdfium2	5.15.2	BSD-3-Clause, Apache-2.0, dependency licenses	https://pypi.org/project/pypdfium2/5.15.2/	deps/pypdfium2-5.15.2.dist-info
+python-bidi	0.6.12	GNU Library or Lesser General Public License (LGPL)	https://pypi.org/project/python-bidi/0.6.12/	deps/python_bidi-0.6.12.dist-info
+python-dateutil	4.0.0	BSD-3-Clause	https://pypi.org/project/python-dateutil/4.0.0/	deps/python_dateutil-4.0.0.dist-info
+python-dateutil	4.0.0	BSD-3-Clause	https://pypi.org/project/python-dateutil/4.0.0/	math-deps/python_dateutil-4.0.0.dist-info
+pywin32-ctypes	0.2.3	BSD-3-Clause	https://pypi.org/project/pywin32-ctypes/0.2.3/	deps/pywin32_ctypes-0.2.3.dist-info
+PyYAML	6.0.2	MIT	https://pypi.org/project/PyYAML/6.0.2/	deps/PyYAML-6.0.2.dist-info
+requests	2.34.2	Apache-2.0	https://pypi.org/project/requests/2.34.2/	deps/requests-2.34.2.dist-info
+ruamel.yaml	0.19.1	MIT	https://pypi.org/project/ruamel.yaml/0.19.1/	deps/ruamel_yaml-0.19.1.dist-info
+safetensors	0.8.0	Apache Software License	https://pypi.org/project/safetensors/0.8.0/	deps/safetensors-0.8.0.dist-info
+setuptools	84.2.1	MIT	https://pypi.org/project/setuptools/84.2.1/	deps/setuptools-84.2.1.dist-info
+shapely	2.2.0	BSD-3-Clause	https://pypi.org/project/shapely/2.2.0/	deps/shapely-2.2.0.dist-info
+six	1.17.0	MIT	https://pypi.org/project/six/1.17.0/	deps/six-1.17.0.dist-info
+tokenizers	0.23.3	Apache Software License	https://pypi.org/project/tokenizers/0.23.3/	deps/tokenizers-0.23.3.dist-info
+tomli	2.4.0	MIT	https://pypi.org/project/tomli/2.4.0/	deps/setuptools/_vendor/tomli-2.4.0.dist-info
+tqdm	4.70.1	MPL-2.0 AND MIT	https://pypi.org/project/tqdm/4.70.1/	deps/tqdm-4.70.1.dist-info
+truststore	0.10.5	MIT	https://pypi.org/project/truststore/0.10.5/	deps/truststore-0.10.5.dist-info
+typing-inspection	0.4.5	MIT	https://pypi.org/project/typing-inspection/0.4.5/	deps/typing_inspection-0.4.5.dist-info
+typing_extensions	4.16.0	PSF-2.0	https://pypi.org/project/typing_extensions/4.16.0/	deps/typing_extensions-4.16.0.dist-info
+tzdata	2026.6	Apache-2.0	https://pypi.org/project/tzdata/2026.6/	deps/tzdata-2026.6.dist-info
+tzdata	2026.6	Apache-2.0	https://pypi.org/project/tzdata/2026.6/	math-deps/tzdata-2026.6.dist-info
+ujson	6.1.0	BSD-3-Clause AND TCL	https://pypi.org/project/ujson/6.1.0/	deps/ujson-6.1.0.dist-info
+urllib3	2.8.0	MIT	https://pypi.org/project/urllib3/2.8.0/	deps/urllib3-2.8.0.dist-info
+wcwidth	0.9.5	MIT License	https://pypi.org/project/wcwidth/0.9.5/	deps/wcwidth-0.9.5.dist-info
+wheel	0.46.3	MIT	https://pypi.org/project/wheel/0.46.3/	deps/setuptools/_vendor/wheel-0.46.3.dist-info
+yarl	1.25.1	Apache-2.0	https://pypi.org/project/yarl/1.25.1/	deps/yarl-1.25.1.dist-info
+zipp	3.23.0	MIT	https://pypi.org/project/zipp/3.23.0/	deps/setuptools/_vendor/zipp-3.23.0.dist-info
