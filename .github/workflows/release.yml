@@ -1,0 +1,46 @@
+name: Windows release
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  package:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate version and obtain pinned dependencies
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ($env:GITHUB_REF_NAME -cnotmatch '^v\d+\.\d+\.\d+$') {throw 'Tag must be vX.Y.Z'}
+          New-Item -ItemType Directory -Force .local | Out-Null
+          gh release download runtime-v1 --repo $env:GITHUB_REPOSITORY --pattern PaperDesk-runtime-v1.zip --dir .local
+          if ($LASTEXITCODE) { throw 'Publish the runtime-v1 prerequisite first' }
+          if (!(Test-Path 'C:\Program Files (x86)\Inno Setup 6\ISCC.exe')) {
+            choco install innosetup --version=6.4.3 -y --no-progress
+            if ($LASTEXITCODE) { throw 'Inno Setup 6 unavailable' }
+          }
+      - name: Test and build Setup and Portable
+        run: |
+          ./scripts/build-and-install.ps1 -PackageOnly -Version ($env:GITHUB_REF_NAME.Substring(1)) -Repository $env:GITHUB_REPOSITORY
+      - name: Create release with both packages and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag=$env:GITHUB_REF_NAME
+          gh release create $tag --repo $env:GITHUB_REPOSITORY --verify-tag --generate-notes --title "PaperDesk $tag" "publish/PaperDesk-$tag-Setup.exe" "publish/PaperDesk-$tag-Portable.zip" publish/SHA256SUMS.txt
+          if ($LASTEXITCODE) { throw 'Publishing failed' }
+
